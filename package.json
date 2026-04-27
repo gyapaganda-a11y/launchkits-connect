@@ -1,0 +1,37 @@
+{
+  "name": "launchkits-connect",
+  "version": "1.0.0",
+  "description": "Free backend infrastructure. Stripe Connect, webhooks, API keys, email, cron, file uploads, audit logs. Replaces 6 SaaS subscriptions.",
+  "author": "LaunchKits <hello@launchkits.dev>",
+  "homepage": "https://launchkits.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gyapaganda-a11y/launchkits-connect"
+  },
+  "license": "MIT",
+  "keywords": ["backend", "api", "stripe-connect", "webhooks", "launchkits", "supabase", "nextjs", "infrastructure", "email", "cron"],
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "add-module": "echo 'Visit https://launchkits.dev/tools to browse available modules'"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.10.0",
+    "@supabase/supabase-js": "^2.101.1",
+    "next": "16.2.2",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "resend": "^6.10.0",
+    "stripe": "^22.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.2",
+    "typescript": "^5"
+  }
+}
